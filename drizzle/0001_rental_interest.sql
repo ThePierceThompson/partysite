@@ -1,0 +1,1 @@
+ALTER TABLE `booking_inquiries` ADD `rental_interest` text DEFAULT 'Photo booth' NOT NULL;

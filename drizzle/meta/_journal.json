@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1795769065227,
+      "tag": "0000_dry_synch",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796074128374,
+      "tag": "0001_rental_interest",
+      "breakpoints": true
+    }
+  ]
+}

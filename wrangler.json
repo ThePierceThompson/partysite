@@ -1,0 +1,24 @@
+{
+  "name": "laramie-event-rentals-54d8579cbd17",
+  "compatibility_date": "2026-05-15",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "laramie-inquiries-54d8579cbd17",
+      "migrations_dir": "drizzle",
+      "database_id": "77dc49a4-9de8-43a3-8faa-f84e60f65055"
+    }
+  ],
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "snowyrangeparty.com",
+      "custom_domain": true
+    }
+  ],
+  "main": "worker/index.ts"
+}
