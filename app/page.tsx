@@ -16,7 +16,7 @@ function Spark() {
 
 const faqs = [
   ["Where do you offer rentals?", "We’re based in Laramie, Wyoming. Planning an event outside town? Include the venue or city in your inquiry so we can check travel and setup."],
-  ["How much does a rental cost?", "Tell us which rental you’re interested in, where you’re hosting, and the hours you have in mind. We’ll use those details to quote your event."],
+  ["How much does a rental cost?", "Our photo booth is $299 for 3 hours, including unlimited photo sessions and event prints, a customized photo frame, a digital photo gallery, props and backdrop, delivery, setup and pickup, and an on-site attendant."],
   ["What do guests take home from the photo booth?", "Each session captures four poses. They print together in a two-by-two layout on one 5 × 3 inch landscape photo."],
   ["Does sending an inquiry reserve my date?", "An inquiry starts the conversation. We’ll check availability and go over pricing and booking details with you before you commit."],
 ];

@@ -1,7 +1,17 @@
 "use client";
 
-import { Flag, Projector } from "lucide-react";
+import { Check, Flag, Projector } from "lucide-react";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "../components/ui/tabs";
+
+const boothIncludes = [
+  "Unlimited photo sessions",
+  "Unlimited event prints",
+  "Customized photo frame",
+  "Digital photo gallery",
+  "Props and backdrop",
+  "Delivery, setup and pickup",
+  "On-site attendant",
+];
 
 const upcoming = [
   {
@@ -40,6 +50,10 @@ export default function RentalTabs() {
           <div className="rental-copy">
             <h3>Photo booth</h3>
             <p>Grab a friend and press the button. A countdown gives you time to switch poses between shots. All four photos come out together on one rectangular print for the fridge.</p>
+            <p className="booth-price"><strong>$299</strong> <span>/ 3 hours</span></p>
+            <ul className="booth-includes" aria-label="Included in your photo booth rental">
+              {boothIncludes.map(item => <li key={item}><Check size={18} aria-hidden="true" /><span>{item}</span></li>)}
+            </ul>
             <a className="text-link" href="#availability">Check booth availability</a>
           </div>
         </article>
