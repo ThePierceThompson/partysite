@@ -38,5 +38,15 @@
         "**/*.mjs"
       ]
     }
-  ]
+  ],
+  "send_email": [
+    {
+      "name": "INQUIRY_MAIL"
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "*/5 * * * *"
+    ]
+  }
 }

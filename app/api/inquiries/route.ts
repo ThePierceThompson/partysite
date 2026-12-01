@@ -1,6 +1,8 @@
+import { env, waitUntil } from "cloudflare:workers";
 import { z } from "zod";
 import { getDb } from "../../../db";
 import { inquiries } from "../../../db/schema";
+import { ensureInquiryEmailQueue, sendInquiryEmail } from "../../../lib/inquiry-email";
 import { todayInWyoming } from "../../../lib/event-date";
 
 const inquirySchema = z.object({
@@ -30,7 +32,9 @@ export async function POST(request: Request) {
     return Response.json({error: "Check your email, event date, and venue or city, then try again."}, {status: 422});
   }
   try {
+    await ensureInquiryEmailQueue(env.DB);
     await getDb().insert(inquiries).values(result.data).onConflictDoNothing({target: inquiries.id});
+    waitUntil(sendInquiryEmail(env, result.data.id));
     return Response.json({received: true}, {status: 201});
   } catch {
     return Response.json({error: "Your request couldn’t be saved. Your details are still here. Please try again."}, {status: 503});
