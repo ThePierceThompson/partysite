@@ -15,6 +15,13 @@
       "when": 1796074128374,
       "tag": "0001_rental_interest",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1796086021307,
+      "tag": "0002_inquiry_phone",
+      "breakpoints": true
     }
   ]
 }

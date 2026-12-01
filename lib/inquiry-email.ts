@@ -49,6 +49,7 @@ export async function sendInquiryEmail(env: Cloudflare.Env, id: string) {
         `Venue or city: ${inquiry.venue}`,
         `Name: ${inquiry.name}`,
         `Email: ${inquiry.email}`,
+        ...(inquiry.phone ? [`Phone: ${inquiry.phone}`] : []),
         "",
         inquiry.notes || "No additional event details.",
         "",

@@ -23,7 +23,7 @@
   "main": "dist/server/index.js",
   "base_dir": "dist/server",
   "build": {
-    "command": "npm run build"
+    "command": "npm run build && node scripts/migrate-production.mjs"
   },
   "assets": {
     "directory": "dist/client"

@@ -9,6 +9,9 @@ const inquirySchema = z.object({
   id: z.string().uuid(),
   name: z.string().trim().min(1).max(100),
   email: z.string().trim().email().max(254),
+  phone: z.string().trim().max(50).refine(
+    value => value === "" || (/[0-9]/.test(value) && !/[\r\n]/.test(value)),
+  ).optional().transform(value => value || null),
   date: z.string().date().refine((date) => date >= todayInWyoming(), "Choose today or a future date."),
   venue: z.string().trim().min(1).max(160),
   interest: z.enum(["Photo booth", "General event inquiry"]).default("Photo booth"),
@@ -29,6 +32,9 @@ export async function POST(request: Request) {
   }
   const result = inquirySchema.safeParse(input);
   if (!result.success) {
+    if (result.error.issues.some(issue => issue.path[0] === "phone")) {
+      return Response.json({error: "Check your phone number or leave it blank."}, {status: 422});
+    }
     return Response.json({error: "Check your email, event date, and venue or city, then try again."}, {status: 422});
   }
   try {

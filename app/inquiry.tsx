@@ -53,8 +53,14 @@ export default function Inquiry() {
         <label><input type="radio" name="interest" value="General event inquiry"/> General event inquiry</label>
       </div>
     </fieldset>
-    <div className="field"><label htmlFor="name">Your name</label><input id="name" name="name" autoComplete="name" maxLength={100} required /></div>
+    <div className="field wide"><label htmlFor="name">Your name</label><input id="name" name="name" autoComplete="name" maxLength={100} required /></div>
     <div className="field"><label htmlFor="email">Email address</label><input type="email" id="email" name="email" autoComplete="email" maxLength={254} required /></div>
+    <div className="field">
+      <label htmlFor="phone">Phone number <span>(optional)</span></label>
+      <input type="tel" id="phone" name="phone" autoComplete="tel" maxLength={50}
+        pattern=".*[0-9].*" title="Enter a phone number, including any country code or extension."
+        placeholder="(307) 555-0123" />
+    </div>
     <div className="field"><label htmlFor="date">Event date</label><input type="date" id="date" name="date" min={today} required /></div>
     <div className="field"><label htmlFor="venue">Venue or city</label><input id="venue" name="venue" placeholder="e.g. Laramie, WY" maxLength={160} required /></div>
     <div className="field wide"><label htmlFor="notes">Event details <span>(optional)</span></label><textarea id="notes" name="notes" placeholder="What are you celebrating? What hours do you have in mind?" rows={3} maxLength={1200} /></div>
