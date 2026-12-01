@@ -23,7 +23,7 @@
   "main": "dist/server/index.js",
   "base_dir": "dist/server",
   "build": {
-    "command": "npm run build"
+    "command": "npm run build && node scripts/provision-inquiry-recipient.mjs"
   },
   "assets": {
     "directory": "dist/client"
