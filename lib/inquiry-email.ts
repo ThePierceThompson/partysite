@@ -16,7 +16,14 @@ export async function ensureInquiryEmailQueue(db: D1Database) {
 
 export async function sendInquiryEmail(env: Cloudflare.Env, id: string) {
   const recipient = env.INQUIRY_EMAIL_TO?.trim();
-  if (!recipient || !env.INQUIRY_MAIL) return;
+  if (!recipient || !env.INQUIRY_MAIL) {
+    console.error("Inquiry saved; email is waiting for Worker configuration", {
+      id,
+      missingRecipient: !recipient,
+      missingEmailBinding: !env.INQUIRY_MAIL,
+    });
+    return;
+  }
 
   // An immediate send and a scheduled retry may both see the same inquiry.
   const job = await env.DB.prepare(
