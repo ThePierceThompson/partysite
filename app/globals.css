@@ -33,7 +33,7 @@ nav{gap:clamp(1.3rem,3vw,3rem);font-size:.94rem;font-weight:700}
 .hero-copy{position:relative;z-index:1}
 .location{display:flex;gap:.44rem;align-items:center;font:700 .84rem/1.35 var(--mono);text-transform:uppercase;letter-spacing:.105em;color:#68533f}
 .pin{display:inline-flex;color:var(--red)}
-h1{font-size:clamp(4.5rem,7.85vw,7.5rem);line-height:.92;letter-spacing:-.066em;margin:1.22rem 0 1.45rem}
+h1{font-size:clamp(3.375rem,5.8875vw,5.625rem);line-height:.92;letter-spacing:-.066em;margin:1.22rem 0 1.45rem}
 h1 em,h2 em{color:var(--red);font-weight:400}
 .hero-copy>p{font-size:clamp(1.05rem,1.35vw,1.19rem);max-width:26rem;line-height:1.55;color:var(--muted);text-wrap:pretty}
 .hero-actions{gap:1.65rem;margin-top:1.85rem;flex-wrap:wrap}
@@ -114,7 +114,7 @@ footer{border-top:1px solid var(--line)}
   .wrap{width:calc(100% - 2.75rem)}.header-inner{min-height:4.4rem}.brand-mark{width:2.6rem}.brand-type b{font-size:1.5rem}.brand-type>span{font-size:.58rem}
   nav .nav-link{display:none}.nav-cta{font-size:.87rem;padding:.47rem .75rem}
   .hero-inner{grid-template-columns:1fr;gap:.8rem;padding-block:2.4rem 1.2rem}
-  .location{font-size:.77rem}h1{font-size:clamp(4.4rem,14.8vw,6.25rem);line-height:.92;margin:1rem 0}
+  .location{font-size:.77rem}h1{font-size:clamp(3.3rem,11.1vw,4.6875rem);line-height:.92;margin:1rem 0}
   .hero-copy>p{font-size:1.02rem;max-width:27rem}.hero-actions{margin-top:1.25rem}
   .button{padding:.78rem 1.03rem}.text-link{font-size:.91rem}
   .gathering-art{width:100%;padding:1.2rem .55rem .85rem}
