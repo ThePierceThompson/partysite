@@ -44,6 +44,9 @@
       "name": "INQUIRY_MAIL"
     }
   ],
+  "secrets": {
+    "required": ["INQUIRY_EMAIL_TO"]
+  },
   "triggers": {
     "crons": [
       "*/5 * * * *"
