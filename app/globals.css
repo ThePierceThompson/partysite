@@ -127,3 +127,11 @@ footer{border-top:1px solid var(--line)}
 @media(max-width:400px){.wrap{width:calc(100% - 2rem)}.inquiry-form{grid-template-columns:1fr}.hero-actions{gap:1.1rem}.band-inner{gap:.2rem .42rem}.band-inner>span:not(.spark){font-size:.96rem}}
 @media(max-width:400px){.header-inner{gap:.5rem}.nav-cta{padding-inline:.6rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+.availability-preview{border-top:1px solid var(--line);scroll-margin-top:1rem}
+.calendar-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.25rem}
+.calendar-heading p{max-width:38rem;color:var(--muted);margin-top:.7rem}
+.calendar-heading>.text-link{flex-shrink:0}
+.availability-frame{display:block;width:100%;height:35rem;border:1px solid var(--line);border-radius:.32rem;background:#fffbef}
+.calendar-fallback{margin-top:.75rem;color:var(--muted);font-size:.9rem}
+@media (max-width:680px){.calendar-heading{align-items:flex-start;flex-direction:column;gap:.65rem}.availability-frame{height:31rem}}

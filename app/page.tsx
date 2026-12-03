@@ -30,7 +30,7 @@ export default function Home() {
         <nav aria-label="Main navigation">
           <a className="nav-link" href="#packages">Packages</a>
           <a className="nav-link" href="#questions">FAQs</a>
-          <a className="nav-cta" href="#availability">Check your date</a>
+          <a className="nav-cta" href="#booking-calendar">Check your date</a>
         </nav>
       </div>
     </header>
@@ -43,7 +43,7 @@ export default function Home() {
             <p>A staffed photo booth for weddings, parties, and campus events in Laramie, Wyoming. Strike four poses and take home a print.</p>
             <div className="hero-actions">
               <a href="#packages" className="button">See packages</a>
-              <a className="text-link" href="#availability">Check your date</a>
+              <a className="text-link" href="#booking-calendar">Check your date</a>
             </div>
           </div>
           <div className="gathering-art">
@@ -58,6 +58,23 @@ export default function Home() {
       <section id="rentals" className="wrap section-space rentals" aria-labelledby="rentals-title">
         <h2 id="rentals-title">The <em>photo booth.</em></h2>
         <PhotoBooth/>
+      </section>
+      <section className="wrap section-space availability-preview" id="booking-calendar" aria-labelledby="calendar-title">
+        <div className="calendar-heading">
+          <div>
+            <h2 id="calendar-title">Photo booth <em>availability.</em></h2>
+            <p>Busy blocks show when the booth is unavailable. A clear date isn’t a reservation, so send an inquiry to confirm your event time.</p>
+          </div>
+          <a className="text-link" href="#availability">Ask about your date</a>
+        </div>
+        <iframe
+          className="availability-frame"
+          title="Snowy Range Party photo booth availability. Busy times only."
+          src="https://calendar.google.com/calendar/embed?src=ca1eb27a360e991de0c486cea1c12abb6dd7292b89d0f26671fa189aaa5910c0%40group.calendar.google.com&ctz=America%2FDenver&showPrint=0&showTitle=0&showCalendars=0"
+          loading="lazy"
+          referrerPolicy="strict-origin-when-cross-origin"
+        />
+        <p className="calendar-fallback">Having trouble viewing the calendar? <a className="text-link" href="https://calendar.google.com/calendar/embed?src=ca1eb27a360e991de0c486cea1c12abb6dd7292b89d0f26671fa189aaa5910c0%40group.calendar.google.com&ctz=America%2FDenver&showPrint=0&showTitle=0&showCalendars=0" target="_blank" rel="noopener noreferrer">Open it in Google Calendar</a>.</p>
       </section>
       <section className="booking" id="availability" aria-labelledby="booking-title">
         <div className="wrap booking-inner"><div>

@@ -47,7 +47,7 @@ export default function PhotoBooth() {
           <strong>Scheduled downtime: $25/hour.</strong>{" "}
           Pause the booth for dinner or speeches, then pick up where you left off. Breaks don’t count toward your package’s active booth time.
         </p>
-        <a className="button" href="#availability">Check your date</a>
+        <a className="button" href="#booking-calendar">See availability</a>
       </section>
     </>
   );
