@@ -47,6 +47,10 @@ export default function PhotoBooth() {
           <strong>Scheduled downtime: $25/hour.</strong>{" "}
           Pause the booth for dinner or speeches, then pick up where you left off. Breaks don’t count toward your package’s active booth time.
         </p>
+        <p className="package-description" style={{ marginBottom: "1rem" }}>
+          <strong>Travel fees.</strong>{" "}
+          Travel fees may apply depending on your venue. <a className="text-link" href="#availability">Send us your venue or city</a> and we’ll confirm any travel fee before you book.
+        </p>
         <a className="button" href="#booking-calendar">See availability</a>
       </section>
     </>
