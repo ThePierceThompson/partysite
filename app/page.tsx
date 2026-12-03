@@ -19,6 +19,7 @@ const faqs = [
   ["How much does a rental cost?", "Packages range from $400 to $650 based on how long you’d like the booth. Every package includes the same prints, gallery, and on-site service."],
   ["What do guests take home from the photo booth?", "Each session captures four poses. They print together in a two-by-two layout on one 4 × 6-inch landscape photo."],
   ["Does sending an inquiry reserve my date?", "An inquiry starts the conversation. We’ll check availability and go over pricing and booking details with you before you commit."],
+  ["How do payments work?", "After we confirm availability and you approve the quote, we’ll send a private PayPal invoice. You can pay by card or PayPal. For weddings, a 25% nonrefundable deposit reserves your date. The remaining 75% is due 14 days before the wedding."],
 ];
 
 export default function Home() {
@@ -80,7 +81,7 @@ export default function Home() {
         <div className="wrap booking-inner"><div>
           <h2 id="booking-title">Check your <em>date.</em></h2>
           <p>Tell us where and when you’re gathering. If you have a package in mind, mention it in the event details. We’ll follow up by email.</p>
-          <p className="booking-note">Free to inquire. We’ll confirm the booking with you separately.</p>
+          <p className="booking-note">Free to inquire. There’s no payment until we confirm availability and you approve your quote.</p>
         </div><Inquiry/></div>
       </section>
       <section className="wrap faq section-space" aria-labelledby="faq-title" id="questions">
