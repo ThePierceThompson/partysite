@@ -1,5 +1,5 @@
 import Inquiry from "./inquiry";
-import RentalTabs from "./rental-tabs";
+import PhotoBooth from "./photo-booth";
 
 function Brand() {
   return (
@@ -16,8 +16,8 @@ function Spark() {
 
 const faqs = [
   ["Where do you offer rentals?", "We’re based in Laramie, Wyoming. Planning an event outside town? Include the venue or city in your inquiry so we can check travel and setup."],
-  ["How much does a rental cost?", "Our photo booth is $299 for 3 hours, including unlimited photo sessions and event prints, a customized photo frame, a digital photo gallery, props and backdrop, delivery, setup and pickup, and an on-site attendant."],
-  ["What do guests take home from the photo booth?", "Each session captures four poses. They print together in a two-by-two layout on one 5 × 3 inch landscape photo."],
+  ["How much does a rental cost?", "Packages range from $400 to $650 based on how long you’d like the booth. Every package includes the same prints, gallery, and on-site service."],
+  ["What do guests take home from the photo booth?", "Each session captures four poses. They print together in a two-by-two layout on one 4 × 6-inch landscape photo."],
   ["Does sending an inquiry reserve my date?", "An inquiry starts the conversation. We’ll check availability and go over pricing and booking details with you before you commit."],
 ];
 
@@ -28,7 +28,7 @@ export default function Home() {
       <div className="wrap header-inner">
         <Brand/>
         <nav aria-label="Main navigation">
-          <a className="nav-link" href="#rentals">Our rentals</a>
+          <a className="nav-link" href="#packages">Packages</a>
           <a className="nav-link" href="#questions">FAQs</a>
           <a className="nav-cta" href="#availability">Check your date</a>
         </nav>
@@ -40,9 +40,9 @@ export default function Home() {
           <div className="hero-copy">
             <div className="location"><span className="pin" aria-hidden="true"><svg width="15" height="17" viewBox="0 0 16 18" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="M14 7c0 4.1-6 9.6-6 9.6S2 11.1 2 7a6 6 0 0 1 12 0Z"/><circle cx="8" cy="7" r="1.7"/></svg></span>Laramie, Wyoming</div>
             <h1 id="hero-title">Gather your<br/><em>people.</em></h1>
-            <p>Event rentals for Wyoming get-togethers, from backyard birthdays to the last dance at your wedding.</p>
+            <p>A staffed photo booth for weddings, parties, and campus events in Laramie, Wyoming. Strike four poses and take home a print.</p>
             <div className="hero-actions">
-              <a href="#rentals" className="button">Explore rentals</a>
+              <a href="#packages" className="button">See packages</a>
               <a className="text-link" href="#availability">Check your date</a>
             </div>
           </div>
@@ -56,13 +56,13 @@ export default function Home() {
       </section>
       <div className="occasion-band" aria-label="Event types"><div className="wrap band-inner"><span>Weddings</span><Spark/><span>Parties</span><Spark/><span>Campus events</span><Spark/><span>Community gatherings</span></div></div>
       <section id="rentals" className="wrap section-space rentals" aria-labelledby="rentals-title">
-        <h2 id="rentals-title">Our <em>rentals.</em></h2>
-        <RentalTabs/>
+        <h2 id="rentals-title">The <em>photo booth.</em></h2>
+        <PhotoBooth/>
       </section>
       <section className="booking" id="availability" aria-labelledby="booking-title">
         <div className="wrap booking-inner"><div>
           <h2 id="booking-title">Check your <em>date.</em></h2>
-          <p>Tell us where and when you’re gathering. We’ll follow up by email with rental availability and a quote.</p>
+          <p>Tell us where and when you’re gathering. If you have a package in mind, mention it in the event details. We’ll follow up by email.</p>
           <p className="booking-note">Free to inquire. We’ll confirm the booking with you separately.</p>
         </div><Inquiry/></div>
       </section>

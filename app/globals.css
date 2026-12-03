@@ -42,7 +42,6 @@ h1 em,h2 em{color:var(--red);font-weight:400}
 .button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
 .button:disabled{opacity:.7;cursor:wait}
 .text-link{background:none;border:0;padding:.2rem 0;border-bottom:1px solid;line-height:1.35;font-weight:700;font-size:.97rem;cursor:pointer}
-/* The lead image is an event scene; the booth sample below keeps the printer's 5:3 format. */
 .gathering-art{padding:1.7rem 1.3rem 1.7rem 1.6rem;min-width:0}
 .postcard{position:relative;background:#fffbef;border:1px solid #d9d1bd;padding:clamp(.45rem,1vw,.9rem);transform:rotate(2deg);box-shadow:0 8px 15px #38261025,0 1px 4px #3826101a}
 .postcard img{display:block;width:100%;height:auto;aspect-ratio:1.36;object-fit:cover;object-position:53% center}
@@ -59,24 +58,24 @@ h2{font-size:clamp(2.6rem,4.65vw,4.35rem);letter-spacing:-.055em;line-height:1.0
 .sample img{display:block;width:100%;height:auto;aspect-ratio:5/3;transform:rotate(-2deg);box-shadow:1px 5px 9px #32260e33}
 .sample figcaption{text-align:center;margin-top:1.2rem;color:#575244;font:.8rem/1.4 var(--mono)}
 h3{font-size:clamp(1.5rem,2.2vw,2.05rem);letter-spacing:-.04em;line-height:1.13}
-.rental-copy h3{font-size:clamp(2.2rem,4vw,3.6rem)}
-.rental-copy p{max-width:32rem;margin:1rem 0 1.1rem;color:var(--muted);font-size:1.06rem}
-.rental-copy .booth-price{display:flex;align-items:baseline;gap:.5rem;margin:1.5rem 0 1rem;color:var(--ink)}
+.rental-copy h3{font-size:clamp(1.8rem,3.15vw,2.85rem);margin-bottom:1.1rem}
+.booth-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:.4rem;margin:.55rem 0 .7rem}
 .booth-price strong{font-family:var(--serif);font-size:3rem;font-weight:400;line-height:1.1}
 .booth-price span{font-size:1.1rem}
 .booth-includes{list-style:none;padding:0;margin:0 0 1.5rem;display:grid;gap:.55rem}
-.booth-includes li{display:flex;align-items:baseline;gap:.65rem}
-.booth-includes svg{flex:none;align-self:center;color:var(--red)}
-.rental-tabs{margin-top:1.8rem}
-.rental-tab-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--line)}
-.rental-tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.15rem;min-height:4.3rem;padding:.55rem .65rem;cursor:pointer;border:0;border-bottom:3px solid transparent;background:transparent;color:var(--ink);font-weight:700;line-height:1.2;text-align:center}
-.rental-tab:hover{background:#eee7d7}
-.rental-tab[data-state="active"]{background:#f1e6d6;border-bottom-color:var(--red);color:#8d301f}
-.rental-tab .tab-status{font-size:.875rem;font-weight:400;color:var(--muted)}
-.rental-panel:focus-visible{outline:2px solid var(--red);outline-offset:4px}
-.upcoming-rental{display:flex;align-items:flex-start;gap:1.5rem;padding:clamp(1.5rem,4vw,3.5rem);margin-top:2rem;background:#eee8d8;border:1px solid var(--line)}
-.upcoming-rental>svg{flex:none;color:var(--red)}
-.upcoming-rental p{margin-bottom:0}
+.booth-includes li{display:flex;align-items:flex-start;gap:.65rem}
+.booth-includes svg{flex:none;margin-top:.24rem;color:var(--red)}
+#packages{scroll-margin-top:1.25rem}
+.booth-packages{border-top:1px solid var(--line);padding-top:clamp(1.65rem,4vw,3rem)}
+.booth-packages h3{font-size:clamp(1.9rem,3.1vw,2.8rem)}
+.package-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.2rem 0 1.6rem}
+.package-card{position:relative;background:#fffbef;border:1px solid var(--line);border-top:3px solid var(--line);padding:clamp(1rem,2.4vw,1.65rem)}
+.package-featured{border-color:#bc402c;background:#f6ead9}
+.package-card h4{font:400 1.65rem/1.14 var(--serif);margin:0}
+.package-tag{display:inline-block;font:700 .75rem/1.3 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:#8d301f;margin-bottom:.55rem}
+.package-description{color:var(--muted);font-size:.94rem}
+@media(min-width:681px){.package-card:not(.package-featured) h4{margin-top:1.525rem}}
+@media(max-width:680px){.package-grid{grid-template-columns:1fr;gap:.7rem}}
 .booking p,.faq p,.received p{color:var(--muted);margin-top:.65rem;line-height:1.6}
 .booking{border-block:1px solid var(--line);background:#ece7d7}
 .booking-inner,.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,6.6vw,6.5rem)}
@@ -123,8 +122,6 @@ footer{border-top:1px solid var(--line)}
   .band-inner>span:not(.spark){font-size:1.02rem}.band-inner .spark{font-size:.75rem}
   .featured-rental,.booking-inner,.faq{grid-template-columns:1fr}
   .featured-rental{gap:1.4rem;padding-block:1.5rem 2rem}
-  .rental-tab{font-size:.94rem;padding-inline:.25rem;min-height:4.7rem}
-  .upcoming-rental{flex-direction:column;gap:.8rem}
   .section-space,.booking-inner{padding-block:3rem}.inquiry-form{gap:.9rem}.footer-inner>span{display:none}
 }
 @media(max-width:400px){.wrap{width:calc(100% - 2rem)}.inquiry-form{grid-template-columns:1fr}.hero-actions{gap:1.1rem}.band-inner{gap:.2rem .42rem}.band-inner>span:not(.spark){font-size:.96rem}}

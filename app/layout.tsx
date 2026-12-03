@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Snowy Range Party Co. | Event rentals in Laramie, Wyoming",
-  description: "Snowy Range Party Co. offers event rentals in Laramie, Wyoming. Check photo booth availability for your wedding, backyard party, or campus event.",
+  title: "Photo Booth Rental in Laramie, Wyoming | Snowy Range Party Co.",
+  description: "Staffed photo booth rentals in Laramie, Wyoming, from $400. Every package comes with 4 × 6 prints, a custom design, and a digital gallery.",
   openGraph: {siteName: "Snowy Range Party Co."},
   icons: {icon: "/favicon.svg"},
 };

@@ -1,6 +1,6 @@
 # Snowy Range Party Co.
 
-Source for [snowyrangeparty.com](https://snowyrangeparty.com/). The homepage and rental tabs live in `app/`. The availability form posts to `app/api/inquiries/route.ts` and stores inquiries in Cloudflare D1.
+Source for [snowyrangeparty.com](https://snowyrangeparty.com/). The homepage and photo booth packages live in `app/`. The availability form posts to `app/api/inquiries/route.ts` and stores inquiries in Cloudflare D1.
 
 ## Local development
 
