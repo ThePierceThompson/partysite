@@ -19,15 +19,27 @@ export default function PhotoBooth() {
   return (
     <>
       <article className="featured-rental">
-        <figure className="sample">
-          <img src="/photos/booth-print-5x3.webp" width="1500" height="900" loading="lazy" alt="Four poses of three friends arranged in a two-by-two photo booth collage."/>
-          <figcaption>Example four-photo layout</figcaption>
+        <figure className="booth-product">
+          <img
+            src="/photos/snowy-range-photo-booth.webp"
+            srcSet="/photos/snowy-range-photo-booth-small.webp 600w, /photos/snowy-range-photo-booth.webp 1086w"
+            sizes="(max-width: 400px) calc(100vw - 4.625rem), (max-width: 680px) min(26rem, calc(100vw - 5.375rem)), (max-width: 840px) calc(47vw - 4.375rem), (max-width: 1104px) calc(41.5vw - 2.625rem), 416px"
+            width="1086"
+            height="1448"
+            loading="lazy"
+            decoding="async"
+            alt="Snowy Range Party photo booth with a wooden cabinet, portrait screen, webcam, and photo-print tray."
+          />
         </figure>
         <div className="rental-copy">
           <h3>Included with every package</h3>
           <ul className="booth-includes">
             {includes.map(item => <li key={item}><Check size={18} aria-hidden="true"/><span>{item}</span></li>)}
           </ul>
+          <figure className="sample">
+            <img src="/photos/booth-print-5x3.webp" width="1500" height="900" loading="lazy" alt="Four poses of three friends arranged in a two-by-two photo booth collage."/>
+            <figcaption>Example four-photo layout</figcaption>
+          </figure>
         </div>
       </article>
 

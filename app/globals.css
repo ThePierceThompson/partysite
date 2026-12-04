@@ -54,9 +54,12 @@ h1 em,h2 em{color:var(--red);font-weight:400}
 .section-space{padding-block:clamp(3.5rem,6vw,5.8rem)}
 h2{font-size:clamp(2.6rem,4.65vw,4.35rem);letter-spacing:-.055em;line-height:1.04;text-wrap:balance}
 .featured-rental{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,6vw,5.5rem);align-items:center;padding-block:2.4rem}
+.booth-product{display:flex;align-items:center;justify-content:center;min-width:0;padding:1.25rem;background:#efe8d9;border:1px solid var(--line)}
+.booth-product img{display:block;width:100%;max-width:26rem;height:auto;object-fit:contain}
 .sample{background:#e9e2d1;padding:clamp(1.6rem,3.3vw,3.3rem);box-shadow:inset 0 0 0 1px #dcd2bb}
 .sample img{display:block;width:100%;height:auto;aspect-ratio:5/3;transform:rotate(-2deg);box-shadow:1px 5px 9px #32260e33}
 .sample figcaption{text-align:center;margin-top:1.2rem;color:#575244;font:.8rem/1.4 var(--mono)}
+.rental-copy .sample{max-width:30rem;padding:1.25rem;margin-top:1.5rem}
 h3{font-size:clamp(1.5rem,2.2vw,2.05rem);letter-spacing:-.04em;line-height:1.13}
 .rental-copy h3{font-size:clamp(1.8rem,3.15vw,2.85rem);margin-bottom:1.1rem}
 .booth-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:.4rem;margin:.55rem 0 .7rem}
